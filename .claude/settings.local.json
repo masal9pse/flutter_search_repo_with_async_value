@@ -1,0 +1,13 @@
+{
+  "model": "haiku",
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub:*)",
+      "Bash(flutter test:*)",
+      "WriteFile(*)",
+      "editFile(*)",
+      "CreateFile(*)",
+      "DeleteFile(*)"
+    ]
+  }
+}

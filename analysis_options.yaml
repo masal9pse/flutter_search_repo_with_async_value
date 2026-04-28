@@ -1,0 +1,23 @@
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  language:
+    strict-casts: false
+    strict-inference: false
+    strict-raw-types: false
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  errors:
+    invalid_annotation_target: ignore
+    invalid_use_of_protected_member: error    
+    deprecated_member_use_from_same_package: info    
+    prefer_const_constructors: warning
+    close_sinks: info
+linter:
+  rules:
+    close_sinks: true
+    public_member_api_docs: false
+    use_decorated_box: true
+    require_trailing_commas: true
+    prefer_expression_function_bodies: false

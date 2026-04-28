@@ -1,0 +1,28 @@
+{
+  "dart.flutterSdkPath": "~/.local/share/mise/installs/flutter/3.38.1-stable",
+  "explorer.compactFolders": false,
+  "cSpell.ignoreRegExpList": [
+    "[０-９Ａ-Ｚａ-ｚぁ-んァ-ヶ亜-熙纊-黑]+",
+    "riverpod",
+    "codecheck",
+    "cupertino",
+    "lcov",
+    "genhtml",
+    "pubspec",
+    "yumemi"
+  ],
+  "[dart]": {
+    "editor.rulers": [80],
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit",
+      "source.organizeImports": "explicit",
+      "source.addMissingImports": "explicit"
+    },
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.suggestSelection": "first",
+    "editor.tabCompletion": "onlySnippets",
+    "editor.wordBasedSuggestions": "off"
+  }
+}

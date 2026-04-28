@@ -1,0 +1,42 @@
+{
+    // IntelliSense を使用して利用可能な属性を学べます。
+    // 既存の属性の説明をホバーして表示します。
+    // 詳細情報は次を確認してください: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "flutter_engineer_codecheck dev",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--dart-define-from-file=define/dev.json",
+            ]
+        },
+        {
+            "name": "flutter_engineer_codecheck mock",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--dart-define-from-file=define/mock.json",
+            ]
+        },
+        {
+            "name": "flutter_engineer_codecheck stg",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile",
+            "args": [
+                "--dart-define-from-file=define/stg.json",
+            ]
+        },
+        {
+            "name": "flutter_engineer_codecheck prod",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release",
+            "args": [
+                "--dart-define-from-file=define/prod.json",
+            ]
+        },
+    ]
+}
